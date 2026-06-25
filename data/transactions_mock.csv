@@ -1,0 +1,714 @@
+date,description,amount,category,spend_type,account
+2024-11-24,Online Retailer A,26.65,Shopping,Avoidable,Account_A
+2024-11-25,Auto Insurance A,96.31,Insurance,Necessary,Account_A
+2024-11-25,Supermarket,56.03,Groceries,Necessary,Account_B
+2024-11-25,Supermarket,5.16,Groceries,Necessary,Account_B
+2024-11-25,Warehouse Store,114.09,Groceries,Necessary,Account_B
+2024-11-27,Mobile/Internet Provider,85.38,Utilities,Necessary,Account_C
+2024-11-28,International Transfer,821.91,Remittance,Necessary,Account_C
+2024-11-29,Mortgage Lender,4349.23,Housing,Necessary,Account_C
+2024-11-29,Electric Utility,160.61,Utilities,Necessary,Account_A
+2024-11-29,Online Retailer A,1.07,Shopping,Avoidable,Account_A
+2024-12-04,Online Retailer A,1.81,Shopping,Avoidable,Account_A
+2024-12-04,Discount Grocery,80.08,Groceries,Necessary,Account_C
+2024-12-04,Restaurant/Fast Food,40.58,Medical,Necessary,Account_B
+2024-12-08,Warehouse Gas Station,36.16,Gas,Necessary,Account_B
+2024-12-08,Warehouse Store,138.04,Groceries,Necessary,Account_B
+2024-12-08,Other Purchase,114.7,Groceries,Necessary,Account_B
+2024-12-08,Other Purchase,2.0,Groceries,Necessary,Account_B
+2024-12-08,Other Purchase,18.13,Groceries,Necessary,Account_B
+2024-12-08,Online Retailer A,13.89,Shopping,Avoidable,Account_A
+2024-12-09,HOA Payment,55.88,Housing,Necessary,Account_A
+2024-12-11,Other Purchase,3.15,Shopping,Avoidable,Account_B
+2024-12-11,Online Retailer A,19.41,Shopping,Avoidable,Account_A
+2024-12-12,Mobile/Internet Provider,296.85,Utilities,Necessary,Account_C
+2024-12-14,Restaurant/Fast Food,103.93,Medical,Necessary,Account_B
+2024-12-14,Restaurant/Fast Food,121.28,Government,Necessary,Account_B
+2024-12-14,Restaurant/Fast Food,33.93,Government,Necessary,Account_B
+2024-12-14,Warehouse Store,47.96,Groceries,Necessary,Account_B
+2024-12-16,Online Retailer A,15.66,Shopping,Avoidable,Account_A
+2024-12-17,Supermarket,27.32,Groceries,Necessary,Account_B
+2024-12-18,Streaming Service B,1.11,Subscriptions,Avoidable,Account_A
+2024-12-19,Water/Sewer Utility,132.25,Utilities,Necessary,Account_A
+2024-12-20,Medical Provider A,52.34,Medical,Necessary,Account_A
+2024-12-21,Supermarket,15.14,Groceries,Necessary,Account_B
+2024-12-21,Supermarket,3.95,Groceries,Necessary,Account_B
+2024-12-21,Supermarket,8.6,Groceries,Necessary,Account_B
+2024-12-26,Warehouse Gas Station,26.2,Gas,Necessary,Account_B
+2024-12-26,Warehouse Store,101.8,Groceries,Necessary,Account_B
+2024-12-26,Grocery Store,16.34,Groceries,Necessary,Account_B
+2024-12-26,Auto Insurance A,94.29,Insurance,Necessary,Account_A
+2024-12-27,Waste Disposal Service,71.29,Utilities,Necessary,Account_A
+2024-12-28,Online Retailer A,21.65,Shopping,Avoidable,Account_A
+2024-12-28,Electric Utility,186.18,Utilities,Necessary,Account_A
+2024-12-29,Mobile/Internet Provider,88.5,Utilities,Necessary,Account_C
+2025-01-01,Medical Provider A,49.06,Medical,Necessary,Account_A
+2025-01-01,Discount Grocery,45.7,Groceries,Necessary,Account_C
+2025-01-01,Mortgage Lender,4357.13,Housing,Necessary,Account_C
+2025-01-02,Physical Therapy,49.44,Medical,Necessary,Account_A
+2025-01-04,Physical Therapy,79.1,Medical,Necessary,Account_A
+2025-01-08,Warehouse Store,101.48,Groceries,Necessary,Account_B
+2025-01-09,Discount Grocery,42.57,Groceries,Necessary,Account_C
+2025-01-10,Mobile/Internet Provider,301.84,Utilities,Necessary,Account_C
+2025-01-11,International Transfer,570.44,Remittance,Necessary,Account_C
+2025-01-11,Mortgage Lender,205.74,Housing,Necessary,Account_C
+2025-01-11,Supermarket,5.14,Groceries,Necessary,Account_B
+2025-01-11,Supermarket,21.88,Groceries,Necessary,Account_B
+2025-01-11,Online Retailer A,6.03,Shopping,Avoidable,Account_A
+2025-01-11,Tax Service,201.05,Tax Preparation,Necessary,Account_A
+2025-01-12,Medical Provider B,50.34,Medical,Necessary,Account_A
+2025-01-15,Discount Grocery,30.0,Groceries,Necessary,Account_C
+2025-01-16,Online Retailer A,15.78,Shopping,Avoidable,Account_A
+2025-01-18,Streaming Service B,1.11,Subscriptions,Avoidable,Account_A
+2025-01-18,Supermarket,57.27,Groceries,Necessary,Account_B
+2025-01-23,Auto Insurance A,97.57,Insurance,Necessary,Account_A
+2025-01-24,Supermarket,4.11,Groceries,Necessary,Account_B
+2025-01-24,Supermarket,50.29,Groceries,Necessary,Account_B
+2025-01-24,ATM Withdrawal,2010.72,Cash,Necessary,Account_C
+2025-01-25,Mobile/Internet Provider,87.27,Utilities,Necessary,Account_C
+2025-01-26,Gas Station,4901.98,Cash,Necessary,Account_C
+2025-01-26,Medical Provider A,95.31,Medical,Necessary,Account_A
+2025-01-26,Electric Utility,199.38,Utilities,Necessary,Account_A
+2025-01-27,Online Retailer A,31.9,Shopping,Avoidable,Account_A
+2025-01-27,HOA Payment,54.65,Housing,Necessary,Account_A
+2025-01-28,Warehouse Store,177.31,Groceries,Necessary,Account_B
+2025-01-28,Warehouse Gas Station,35.07,Gas,Necessary,Account_B
+2025-01-29,Clothing/Department Store,11.26,Shopping,Avoidable,Account_B
+2025-01-29,Mortgage Lender,3735.83,Housing,Necessary,Account_C
+2025-01-29,General Retailer,57.61,Groceries,Necessary,Account_B
+2025-01-30,Ethnic Grocery Store,7.6,Groceries,Necessary,Account_B
+2025-01-30,Ethnic Grocery Store,1.16,Groceries,Necessary,Account_B
+2025-01-30,Ethnic Grocery Store,122.0,Groceries,Necessary,Account_B
+2025-01-30,Ethnic Grocery Store,10.65,Groceries,Necessary,Account_B
+2025-01-30,Ethnic Grocery Store,24.83,Groceries,Necessary,Account_B
+2025-02-01,Physical Therapy,83.35,Medical,Necessary,Account_A
+2025-02-04,Supermarket,37.0,Groceries,Necessary,Account_B
+2025-02-06,Online Retailer A,41.17,Shopping,Avoidable,Account_A
+2025-02-06,International Transfer,767.2,Remittance,Necessary,Account_C
+2025-02-07,Mobile/Internet Provider,286.23,Utilities,Necessary,Account_C
+2025-02-07,Restaurant/Fast Food,75.33,Dining Out,Avoidable,Account_B
+2025-02-07,General Retailer,29.32,Groceries,Necessary,Account_B
+2025-02-10,Supermarket,25.7,Groceries,Necessary,Account_B
+2025-02-10,Medical Provider B,48.26,Medical,Necessary,Account_A
+2025-02-12,Discount Grocery,121.48,Groceries,Necessary,Account_C
+2025-02-13,Other Purchase,20.59,Dining Out,Avoidable,Account_B
+2025-02-13,Online Retailer A,16.21,Shopping,Avoidable,Account_A
+2025-02-14,Warehouse Store,184.89,Groceries,Necessary,Account_B
+2025-02-14,Ethnic Grocery Store,31.36,Groceries,Necessary,Account_B
+2025-02-14,Supermarket,5.74,Groceries,Necessary,Account_B
+2025-02-14,Restaurant/Fast Food,8.67,Dining Out,Avoidable,Account_B
+2025-02-14,Warehouse Gas Station,33.44,Gas,Necessary,Account_B
+2025-02-15,Mortgage Lender,209.24,Housing,Necessary,Account_C
+2025-02-15,Streaming Service B,1.13,Subscriptions,Avoidable,Account_A
+2025-02-19,Discount Grocery,61.2,Groceries,Necessary,Account_C
+2025-02-22,Waste Disposal Service,64.51,Utilities,Necessary,Account_A
+2025-02-22,HOA Payment,159.53,Housing,Necessary,Account_A
+2025-02-23,Auto Insurance B,107.96,Insurance,Necessary,Account_A
+2025-02-23,Auto Insurance A,99.04,Insurance,Necessary,Account_A
+2025-02-24,Online Retailer A,8.71,Shopping,Avoidable,Account_A
+2025-02-24,Electric Utility,160.61,Utilities,Necessary,Account_A
+2025-02-24,Other Purchase,8.45,Shopping,Avoidable,Account_B
+2025-02-24,Supermarket,72.27,Groceries,Necessary,Account_B
+2025-02-26,Discount Grocery,32.89,Groceries,Necessary,Account_C
+2025-02-26,Mobile/Internet Provider,84.18,Utilities,Necessary,Account_C
+2025-02-27,Warehouse Store,160.14,Groceries,Necessary,Account_B
+2025-02-27,Mortgage Lender,3761.77,Housing,Necessary,Account_C
+2025-03-01,Medical Provider A,48.38,Medical,Necessary,Account_A
+2025-03-05,Supermarket,18.69,Groceries,Necessary,Account_B
+2025-03-05,Physical Therapy,82.9,Medical,Necessary,Account_A
+2025-03-05,Discount Grocery,12.96,Groceries,Necessary,Account_C
+2025-03-06,Supermarket,5.03,Groceries,Necessary,Account_B
+2025-03-06,Dollar Store,10.32,Shopping,Avoidable,Account_B
+2025-03-06,Shipping Service,22.22,Shipping,Necessary,Account_B
+2025-03-08,General Retailer,22.63,Groceries,Necessary,Account_B
+2025-03-08,Supermarket,11.59,Groceries,Necessary,Account_B
+2025-03-09,Clothing/Department Store,39.28,Shopping,Avoidable,Account_B
+2025-03-09,Grocery Gas Station,34.94,Groceries,Necessary,Account_B
+2025-03-09,Online Retailer A,41.58,Shopping,Avoidable,Account_A
+2025-03-10,Online Retailer A,16.13,Shopping,Avoidable,Account_A
+2025-03-11,Grocery Store,39.08,Groceries,Necessary,Account_B
+2025-03-11,Ethnic Grocery Store,15.12,Groceries,Necessary,Account_B
+2025-03-12,Entertainment/Attraction,45.84,Entertainment,Avoidable,Account_A
+2025-03-12,Mobile/Internet Provider,270.78,Utilities,Necessary,Account_C
+2025-03-13,Warehouse Store,80.9,Groceries,Necessary,Account_B
+2025-03-13,Warehouse Gas Station,34.63,Gas,Necessary,Account_B
+2025-03-14,Warehouse Store,18.69,Groceries,Necessary,Account_B
+2025-03-14,Medical Provider B,50.45,Medical,Necessary,Account_A
+2025-03-14,Warehouse Store,31.1,Groceries,Necessary,Account_B
+2025-03-15,Ethnic Grocery Store,35.26,Groceries,Necessary,Account_B
+2025-03-16,Online Retailer A,16.38,Shopping,Avoidable,Account_A
+2025-03-19,International Transfer,719.79,Remittance,Necessary,Account_C
+2025-03-19,Online Retailer A,8.35,Shopping,Avoidable,Account_A
+2025-03-19,Grocery Store,38.57,Groceries,Necessary,Account_B
+2025-03-19,Streaming Service B,1.09,Subscriptions,Avoidable,Account_A
+2025-03-20,Grocery Store,20.63,Groceries,Necessary,Account_B
+2025-03-20,Warehouse Store,124.41,Groceries,Necessary,Account_B
+2025-03-20,Supermarket,26.9,Groceries,Necessary,Account_B
+2025-03-20,Discount Grocery,0.66,Groceries,Necessary,Account_C
+2025-03-20,Discount Grocery,45.77,Groceries,Necessary,Account_C
+2025-03-20,Ethnic Grocery Store,86.26,Groceries,Necessary,Account_B
+2025-03-22,Online Retailer A,79.54,Shopping,Avoidable,Account_A
+2025-03-24,Other Purchase,8.39,Shopping,Avoidable,Account_B
+2025-03-25,Supermarket,13.88,Groceries,Necessary,Account_B
+2025-03-25,Supermarket,4.16,Groceries,Necessary,Account_B
+2025-03-25,Restaurant/Fast Food,23.42,Dining Out,Avoidable,Account_B
+2025-03-26,Auto Insurance B,105.6,Insurance,Necessary,Account_A
+2025-03-26,Online Retailer A,13.62,Shopping,Avoidable,Account_A
+2025-03-27,Mobile/Internet Provider,88.25,Utilities,Necessary,Account_C
+2025-03-28,Electric Utility,130.58,Utilities,Necessary,Account_A
+2025-03-29,Mortgage Lender,3735.83,Housing,Necessary,Account_C
+2025-03-29,Supermarket,69.62,Groceries,Necessary,Account_B
+2025-03-31,Medical Provider A,51.34,Medical,Necessary,Account_A
+2025-04-01,Warehouse Store,211.11,Groceries,Necessary,Account_B
+2025-04-01,Dollar Store,20.07,Shopping,Avoidable,Account_B
+2025-04-05,Mortgage Lender,194.6,Housing,Necessary,Account_C
+2025-04-07,Supermarket,66.66,Groceries,Necessary,Account_B
+2025-04-09,Mobile/Internet Provider,281.54,Utilities,Necessary,Account_C
+2025-04-11,Medical Provider B,49.35,Medical,Necessary,Account_A
+2025-04-12,Clothing/Department Store,18.46,Shopping,Avoidable,Account_B
+2025-04-12,Supermarket,40.46,Groceries,Necessary,Account_B
+2025-04-12,Clothing/Department Store,16.22,Shopping,Avoidable,Account_B
+2025-04-14,Supermarket,33.83,Groceries,Necessary,Account_B
+2025-04-16,Online Retailer A,16.07,Shopping,Avoidable,Account_A
+2025-04-17,Streaming Service B,1.09,Subscriptions,Avoidable,Account_A
+2025-04-17,Warehouse Gas Station,30.49,Gas,Necessary,Account_B
+2025-04-17,Discount Grocery,47.6,Groceries,Necessary,Account_C
+2025-04-17,Warehouse Store,265.77,Groceries,Necessary,Account_B
+2025-04-17,International Transfer,669.09,Remittance,Necessary,Account_C
+2025-04-18,Online Retailer A,10.87,Shopping,Avoidable,Account_A
+2025-04-18,Online Retailer A,22.96,Shopping,Avoidable,Account_A
+2025-04-18,Online Retailer A,25.02,Shopping,Avoidable,Account_A
+2025-04-19,HOA Payment,50.63,Housing,Necessary,Account_A
+2025-04-21,Water/Sewer Utility,290.79,Utilities,Necessary,Account_A
+2025-04-23,Online Retailer A,25.03,Shopping,Avoidable,Account_A
+2025-04-23,Discount Grocery,12.3,Groceries,Necessary,Account_C
+2025-04-25,Auto Insurance B,128.12,Insurance,Necessary,Account_A
+2025-04-25,Waste Disposal Service,72.23,Utilities,Necessary,Account_A
+2025-04-25,Loan Provider,715.38,Housing,Necessary,Account_C
+2025-04-27,Electric Utility,95.43,Utilities,Necessary,Account_A
+2025-04-28,Supermarket,37.19,Groceries,Necessary,Account_B
+2025-04-30,Discount Grocery,29.17,Groceries,Necessary,Account_C
+2025-04-30,Mobile/Internet Provider,84.7,Utilities,Necessary,Account_C
+2025-04-30,Mortgage Lender,3712.97,Housing,Necessary,Account_C
+2025-05-01,International Transfer,682.83,Remittance,Necessary,Account_C
+2025-05-02,Warehouse Store,105.13,Groceries,Necessary,Account_B
+2025-05-02,Medical Provider A,51.66,Medical,Necessary,Account_A
+2025-05-06,Warehouse Gas Station,36.48,Gas,Necessary,Account_B
+2025-05-06,Warehouse Store,11.7,Groceries,Necessary,Account_B
+2025-05-06,Other Purchase,10.21,Dining Out,Avoidable,Account_B
+2025-05-06,Ethnic Grocery Store,28.7,Groceries,Necessary,Account_B
+2025-05-06,Ethnic Grocery Store,68.6,Groceries,Necessary,Account_B
+2025-05-07,Ethnic Grocery Store,26.48,Groceries,Necessary,Account_A
+2025-05-08,Supermarket,21.7,Groceries,Necessary,Account_B
+2025-05-09,Loan Provider,737.22,Housing,Necessary,Account_C
+2025-05-10,Supermarket,39.57,Groceries,Necessary,Account_B
+2025-05-10,Supermarket,4.88,Groceries,Necessary,Account_B
+2025-05-11,Online Retailer A,10.4,Shopping,Avoidable,Account_A
+2025-05-11,Discount Grocery,25.6,Groceries,Necessary,Account_C
+2025-05-11,Mobile/Internet Provider,269.69,Utilities,Necessary,Account_C
+2025-05-11,Online Retailer A,16.21,Shopping,Avoidable,Account_A
+2025-05-12,Warehouse Store,107.12,Groceries,Necessary,Account_B
+2025-05-14,Medical Provider B,50.03,Medical,Necessary,Account_A
+2025-05-16,Warehouse Store,55.0,Groceries,Necessary,Account_B
+2025-05-16,Ethnic Grocery Store,53.84,Groceries,Necessary,Account_B
+2025-05-17,Mortgage Lender,194.0,Housing,Necessary,Account_C
+2025-05-17,Restaurant/Fast Food,13.61,Dining Out,Avoidable,Account_B
+2025-05-17,Online Retailer A,16.76,Shopping,Avoidable,Account_A
+2025-05-18,Supermarket,29.22,Groceries,Necessary,Account_B
+2025-05-18,Streaming Service B,1.05,Subscriptions,Avoidable,Account_A
+2025-05-19,Warehouse Gas Station,19.66,Gas,Necessary,Account_B
+2025-05-23,Restaurant/Fast Food,104.28,Medical,Necessary,Account_B
+2025-05-23,Supermarket,6.83,Groceries,Necessary,Account_B
+2025-05-23,Supermarket,38.33,Groceries,Necessary,Account_B
+2025-05-24,Discount Grocery,52.79,Groceries,Necessary,Account_C
+2025-05-24,Other Purchase,66.85,Shopping,Avoidable,Account_B
+2025-05-25,Auto Insurance B,99.46,Insurance,Necessary,Account_A
+2025-05-26,Warehouse Gas Station,32.78,Gas,Necessary,Account_B
+2025-05-27,Clothing/Department Store,61.65,Shopping,Avoidable,Account_B
+2025-05-28,Mobile/Internet Provider,82.64,Utilities,Necessary,Account_C
+2025-05-28,Warehouse Store,141.91,Groceries,Necessary,Account_A
+2025-05-29,Mortgage Lender,3787.57,Housing,Necessary,Account_C
+2025-05-30,Electric Utility,101.58,Utilities,Necessary,Account_A
+2025-05-30,Supermarket,24.26,Groceries,Necessary,Account_B
+2025-05-31,Medical Provider A,49.6,Medical,Necessary,Account_A
+2025-06-04,Loan Provider,736.82,Housing,Necessary,Account_C
+2025-06-04,Discount Grocery,60.23,Groceries,Necessary,Account_C
+2025-06-07,Online Retailer A,45.54,Shopping,Avoidable,Account_A
+2025-06-08,Auto Insurance C,944.11,Insurance,Necessary,Account_A
+2025-06-09,Grocery Store,38.26,Groceries,Necessary,Account_B
+2025-06-10,Supermarket,31.36,Groceries,Necessary,Account_B
+2025-06-11,Mobile/Internet Provider,266.5,Utilities,Necessary,Account_C
+2025-06-11,Online Retailer A,13.66,Shopping,Avoidable,Account_A
+2025-06-12,Medical Provider B,51.65,Medical,Necessary,Account_A
+2025-06-13,Warehouse Store,11.29,Groceries,Necessary,Account_B
+2025-06-13,Warehouse Store,192.26,Groceries,Necessary,Account_B
+2025-06-14,Online Retailer A,9.76,Shopping,Avoidable,Account_A
+2025-06-14,Online Retailer A,7.73,Shopping,Avoidable,Account_A
+2025-06-14,Online Retailer A,22.34,Shopping,Avoidable,Account_A
+2025-06-14,Discount Grocery,32.21,Groceries,Necessary,Account_C
+2025-06-15,Online Retailer A,16.27,Shopping,Avoidable,Account_A
+2025-06-18,Streaming Service B,1.08,Subscriptions,Avoidable,Account_A
+2025-06-19,Water/Sewer Utility,133.23,Utilities,Necessary,Account_A
+2025-06-20,Supermarket,85.35,Groceries,Necessary,Account_B
+2025-06-20,HOA Payment,59.5,Housing,Necessary,Account_A
+2025-06-24,Supermarket,30.01,Groceries,Necessary,Account_B
+2025-06-25,Discount Grocery,50.23,Groceries,Necessary,Account_C
+2025-06-26,Waste Disposal Service,72.61,Utilities,Necessary,Account_A
+2025-06-27,Other Purchase,7.9,Shopping,Avoidable,Account_B
+2025-06-27,Warehouse Gas Station,36.74,Gas,Necessary,Account_B
+2025-06-27,Ethnic Grocery Store,83.63,Groceries,Necessary,Account_B
+2025-06-27,Warehouse Store,236.48,Groceries,Necessary,Account_B
+2025-06-27,Electric Utility,108.75,Utilities,Necessary,Account_A
+2025-06-27,Mobile/Internet Provider,83.69,Utilities,Necessary,Account_C
+2025-06-27,Supermarket,5.22,Groceries,Necessary,Account_B
+2025-06-27,Auto Insurance B,103.04,Insurance,Necessary,Account_A
+2025-06-29,Discount Grocery,32.33,Groceries,Necessary,Account_C
+2025-06-29,Mortgage Lender,3706.16,Housing,Necessary,Account_C
+2025-06-29,Dollar Store,23.43,Shopping,Avoidable,Account_B
+2025-07-01,Supermarket,48.04,Groceries,Necessary,Account_B
+2025-07-01,Supermarket,18.03,Groceries,Necessary,Account_B
+2025-07-02,Medical Provider A,48.08,Medical,Necessary,Account_A
+2025-07-06,Loan Provider,622.68,Housing,Necessary,Account_C
+2025-07-06,Discount Grocery,45.93,Groceries,Necessary,Account_C
+2025-07-10,Mobile/Internet Provider,270.89,Utilities,Necessary,Account_C
+2025-07-11,Online Retailer A,31.35,Shopping,Avoidable,Account_A
+2025-07-12,Warehouse Store,148.27,Groceries,Necessary,Account_B
+2025-07-12,Medical Provider B,50.9,Medical,Necessary,Account_A
+2025-07-12,Supermarket,21.41,Groceries,Necessary,Account_B
+2025-07-16,Online Retailer A,16.11,Shopping,Avoidable,Account_A
+2025-07-18,Discount Grocery,61.61,Groceries,Necessary,Account_C
+2025-07-18,Clothing/Department Store,26.22,Shopping,Avoidable,Account_B
+2025-07-18,Streaming Service B,1.13,Subscriptions,Avoidable,Account_A
+2025-07-18,Supermarket,32.23,Groceries,Necessary,Account_B
+2025-07-20,Supermarket,8.53,Groceries,Necessary,Account_B
+2025-07-21,Other Purchase,40.33,Government,Necessary,Account_A
+2025-07-22,Supermarket,11.92,Groceries,Necessary,Account_B
+2025-07-25,Discount Grocery,68.06,Groceries,Necessary,Account_C
+2025-07-25,HOA Payment,243.87,Housing,Necessary,Account_A
+2025-07-26,Loan Provider,672.27,Housing,Necessary,Account_C
+2025-07-26,Auto Insurance B,103.7,Insurance,Necessary,Account_A
+2025-07-27,HOA Payment,64.23,Housing,Necessary,Account_A
+2025-07-28,Supermarket,22.28,Groceries,Necessary,Account_B
+2025-07-28,Online Retailer A,26.8,Shopping,Avoidable,Account_A
+2025-07-28,Electric Utility,112.11,Utilities,Necessary,Account_A
+2025-07-28,Ethnic Grocery Store,78.38,Groceries,Necessary,Account_B
+2025-07-28,Dollar Store,26.69,Shopping,Avoidable,Account_B
+2025-07-30,Mortgage Lender,3774.18,Housing,Necessary,Account_C
+2025-07-30,Mobile/Internet Provider,121.24,Utilities,Necessary,Account_C
+2025-07-30,Online Retailer A,30.1,Shopping,Avoidable,Account_A
+2025-07-31,Online Retailer A,47.37,Shopping,Avoidable,Account_A
+2025-08-01,Medical Provider A,51.4,Medical,Necessary,Account_A
+2025-08-02,Dollar Store,11.73,Shopping,Avoidable,Account_B
+2025-08-02,Warehouse Gas Station,29.32,Gas,Necessary,Account_B
+2025-08-02,Other Purchase,312.13,Shopping,Avoidable,Account_B
+2025-08-02,Supermarket,1.1,Groceries,Necessary,Account_B
+2025-08-02,Warehouse Store,197.11,Groceries,Necessary,Account_B
+2025-08-02,Supermarket,5.24,Groceries,Necessary,Account_B
+2025-08-03,Discount Grocery,38.79,Groceries,Necessary,Account_C
+2025-08-04,Supermarket,0.99,Groceries,Necessary,Account_B
+2025-08-04,Other Purchase,126.9,Professional Services,Necessary,Account_B
+2025-08-04,Clothing/Department Store,13.96,Shopping,Avoidable,Account_B
+2025-08-05,Supermarket,17.88,Groceries,Necessary,Account_B
+2025-08-09,Other Purchase,32.39,Shopping,Avoidable,Account_B
+2025-08-10,Mobile/Internet Provider,277.67,Utilities,Necessary,Account_C
+2025-08-10,Ethnic Grocery Store,1.94,Groceries,Necessary,Account_B
+2025-08-10,Ethnic Grocery Store,43.13,Groceries,Necessary,Account_B
+2025-08-13,Medical Provider B,49.33,Medical,Necessary,Account_A
+2025-08-13,Online Retailer A,7.69,Shopping,Avoidable,Account_A
+2025-08-13,Discount Grocery,35.46,Groceries,Necessary,Account_C
+2025-08-13,Supermarket,82.16,Groceries,Necessary,Account_B
+2025-08-13,Supermarket,6.26,Groceries,Necessary,Account_B
+2025-08-13,Restaurant/Fast Food,4.25,Dining Out,Avoidable,Account_B
+2025-08-14,Medical Provider A,62.5,Medical,Necessary,Account_A
+2025-08-14,Clothing/Department Store,11.13,Shopping,Avoidable,Account_C
+2025-08-16,Online Retailer A,10.82,Shopping,Avoidable,Account_A
+2025-08-16,Online Retailer A,16.47,Shopping,Avoidable,Account_A
+2025-08-16,Online Retailer A,17.44,Shopping,Avoidable,Account_A
+2025-08-17,Supermarket,54.57,Groceries,Necessary,Account_B
+2025-08-17,Clothing/Department Store,24.94,Shopping,Avoidable,Account_B
+2025-08-17,Vehicle Licensing,108.76,Auto,Necessary,Account_A
+2025-08-17,Discount Grocery,32.46,Groceries,Necessary,Account_C
+2025-08-18,Ethnic Grocery Store,11.88,Groceries,Necessary,Account_B
+2025-08-18,Streaming Service B,1.12,Subscriptions,Avoidable,Account_A
+2025-08-19,Grocery Store,16.47,Groceries,Necessary,Account_B
+2025-08-20,Mobile/Internet Provider,152.91,Utilities,Necessary,Account_A
+2025-08-20,Mobile/Internet Provider,310.81,Utilities,Necessary,Account_A
+2025-08-21,Supermarket,21.81,Groceries,Necessary,Account_B
+2025-08-21,Supermarket,4.05,Groceries,Necessary,Account_B
+2025-08-24,Waste Disposal Service,71.55,Utilities,Necessary,Account_A
+2025-08-24,Loan Provider,822.15,Housing,Necessary,Account_C
+2025-08-25,Auto Insurance B,125.55,Insurance,Necessary,Account_A
+2025-08-26,Supermarket,29.59,Groceries,Necessary,Account_B
+2025-08-27,Mobile/Internet Provider,69.12,Utilities,Necessary,Account_C
+2025-08-27,Discount Grocery,45.42,Groceries,Necessary,Account_C
+2025-08-28,Electric Utility,118.16,Utilities,Necessary,Account_A
+2025-08-28,Online Retailer A,31.13,Shopping,Avoidable,Account_A
+2025-08-29,Mortgage Lender,3749.0,Housing,Necessary,Account_C
+2025-08-30,Ethnic Grocery Store,52.92,Groceries,Necessary,Account_B
+2025-08-30,Warehouse Store,235.8,Groceries,Necessary,Account_B
+2025-08-30,Warehouse Gas Station,24.9,Gas,Necessary,Account_B
+2025-08-31,Medical Provider A,50.45,Medical,Necessary,Account_A
+2025-09-04,HOA Payment,146.21,Housing,Necessary,Account_A
+2025-09-04,Online Retailer A,49.42,Shopping,Avoidable,Account_A
+2025-09-04,Water/Sewer Utility,129.81,Utilities,Necessary,Account_A
+2025-09-07,Ethnic Grocery Store,37.17,Groceries,Necessary,Account_B
+2025-09-07,Discount Grocery,82.09,Groceries,Necessary,Account_C
+2025-09-08,Restaurant/Fast Food,4.39,Dining Out,Avoidable,Account_B
+2025-09-08,Clothing/Department Store,41.89,Shopping,Avoidable,Account_B
+2025-09-09,Clothing/Department Store,14.76,Shopping,Avoidable,Account_B
+2025-09-11,Supermarket,15.28,Groceries,Necessary,Account_B
+2025-09-12,Medical Provider B,49.96,Medical,Necessary,Account_A
+2025-09-13,Online Retailer A,77.9,Shopping,Avoidable,Account_A
+2025-09-15,Online Retailer A,17.12,Shopping,Avoidable,Account_A
+2025-09-15,Warehouse Store,342.96,Groceries,Necessary,Account_B
+2025-09-17,Supermarket,103.51,Groceries,Necessary,Account_B
+2025-09-17,Supermarket,10.59,Groceries,Necessary,Account_B
+2025-09-17,Streaming Service B,1.11,Subscriptions,Avoidable,Account_A
+2025-09-17,Medical Provider A,99.19,Medical,Necessary,Account_A
+2025-09-18,Discount Grocery,36.25,Groceries,Necessary,Account_C
+2025-09-18,Loan Provider,207.49,Housing,Necessary,Account_C
+2025-09-19,Online Retailer A,9.68,Shopping,Avoidable,Account_A
+2025-09-19,Online Retailer A,195.32,Shopping,Avoidable,Account_A
+2025-09-20,Ethnic Grocery Store,43.67,Groceries,Necessary,Account_B
+2025-09-20,Discount Grocery,34.98,Groceries,Necessary,Account_C
+2025-09-22,Warehouse Gas Station,25.32,Gas,Necessary,Account_B
+2025-09-22,Other Purchase,22.39,Groceries,Necessary,Account_B
+2025-09-23,Dollar Store,5.54,Shopping,Avoidable,Account_B
+2025-09-23,Grocery Store,14.09,Groceries,Necessary,Account_B
+2025-09-24,Discount Grocery,7.62,Groceries,Necessary,Account_C
+2025-09-24,ATM Withdrawal,993.79,Cash,Necessary,Account_C
+2025-09-24,ATM Withdrawal,988.33,Cash,Necessary,Account_C
+2025-09-24,Mobile/Internet Provider,63.81,Utilities,Necessary,Account_A
+2025-09-26,Auto Insurance B,131.67,Insurance,Necessary,Account_A
+2025-09-27,Mobile/Internet Provider,98.9,Utilities,Necessary,Account_C
+2025-09-27,Electric Utility,130.65,Utilities,Necessary,Account_A
+2025-09-28,Discount Grocery,35.76,Groceries,Necessary,Account_C
+2025-09-28,Supermarket,74.9,Groceries,Necessary,Account_B
+2025-10-01,Medical Provider A,52.43,Medical,Necessary,Account_A
+2025-10-01,Mortgage Lender,3722.19,Housing,Necessary,Account_C
+2025-10-01,Medical Provider A,62.71,Medical,Necessary,Account_A
+2025-10-03,Grocery Gas Station,19.58,Gas,Necessary,Account_B
+2025-10-06,Warehouse Store,414.81,Groceries,Necessary,Account_B
+2025-10-06,Ethnic Grocery Store,118.48,Groceries,Necessary,Account_B
+2025-10-06,Dollar Store,20.66,Shopping,Avoidable,Account_B
+2025-10-08,Discount Grocery,47.31,Groceries,Necessary,Account_C
+2025-10-09,Internet Provider,56.02,Utilities,Necessary,Account_A
+2025-10-09,Loan Provider,764.79,Housing,Necessary,Account_C
+2025-10-12,Medical Provider B,49.77,Medical,Necessary,Account_A
+2025-10-12,Supermarket,66.35,Groceries,Necessary,Account_B
+2025-10-12,Discount Grocery,33.36,Groceries,Necessary,Account_C
+2025-10-15,Supermarket,25.13,Groceries,Necessary,Account_B
+2025-10-15,Supermarket,19.71,Groceries,Necessary,Account_B
+2025-10-15,Restaurant/Fast Food,28.89,Dining Out,Avoidable,Account_B
+2025-10-15,Other Purchase,5.74,Shopping,Avoidable,Account_B
+2025-10-16,Online Retailer A,16.87,Shopping,Avoidable,Account_A
+2025-10-17,Streaming Service A,5.28,Subscriptions,Avoidable,Account_A
+2025-10-18,Grocery Gas Station,31.38,Gas,Necessary,Account_B
+2025-10-18,Grocery Store,15.45,Groceries,Necessary,Account_B
+2025-10-18,Grocery Store,5.37,Groceries,Necessary,Account_B
+2025-10-19,Supermarket,10.19,Groceries,Necessary,Account_B
+2025-10-19,Warehouse Store,2.1,Groceries,Necessary,Account_B
+2025-10-19,Warehouse Store,2.3,Groceries,Necessary,Account_B
+2025-10-19,Warehouse Store,17.93,Groceries,Necessary,Account_B
+2025-10-19,Clothing/Department Store,16.75,Shopping,Avoidable,Account_B
+2025-10-20,Grocery Store,19.48,Groceries,Necessary,Account_B
+2025-10-20,Ethnic Grocery Store,7.89,Groceries,Necessary,Account_B
+2025-10-21,Warehouse Store,195.19,Groceries,Necessary,Account_B
+2025-10-21,Ethnic Grocery Store,39.0,Groceries,Necessary,Account_B
+2025-10-22,Dollar Store,125.02,Shopping,Avoidable,Account_A
+2025-10-22,Online Retailer A,11.24,Shopping,Avoidable,Account_A
+2025-10-22,Ethnic Grocery Store,22.16,Groceries,Necessary,Account_A
+2025-10-22,Online Retailer A,358.56,Shopping,Avoidable,Account_A
+2025-10-22,Clothing/Department Store,27.94,Shopping,Avoidable,Account_B
+2025-10-22,Restaurant/Fast Food,41.33,Dining Out,Avoidable,Account_B
+2025-10-22,Clothing/Department Store,171.73,Shopping,Avoidable,Account_B
+2025-10-24,Discount Grocery,57.1,Groceries,Necessary,Account_C
+2025-10-24,Online Retailer B,234.07,Shopping,Avoidable,Account_A
+2025-10-24,Online Retailer B,16.45,Shopping,Avoidable,Account_A
+2025-10-24,Online Retailer B,5.59,Shopping,Avoidable,Account_A
+2025-10-24,Online Retailer B,9.64,Shopping,Avoidable,Account_A
+2025-10-24,Waste Disposal Service,71.63,Utilities,Necessary,Account_A
+2025-10-25,Mobile/Internet Provider,46.85,Utilities,Necessary,Account_A
+2025-10-25,Auto Insurance B,136.58,Insurance,Necessary,Account_A
+2025-10-25,Online Retailer B,34.22,Shopping,Avoidable,Account_A
+2025-10-27,Restaurant/Fast Food,30.34,Dining Out,Avoidable,Account_B
+2025-10-27,Clothing/Department Store,10.24,Shopping,Avoidable,Account_B
+2025-10-27,Shipping Service,59.55,Shipping,Necessary,Account_A
+2025-10-27,HOA Payment,53.52,Housing,Necessary,Account_A
+2025-10-27,Warehouse Gas Station,33.92,Gas,Necessary,Account_B
+2025-10-27,Clothing/Department Store,15.43,Shopping,Avoidable,Account_B
+2025-10-29,Mobile/Internet Provider,83.43,Utilities,Necessary,Account_C
+2025-10-29,Mortgage Lender,3785.93,Housing,Necessary,Account_C
+2025-10-30,Supermarket,89.86,Groceries,Necessary,Account_B
+2025-10-30,Electric Utility,165.84,Utilities,Necessary,Account_A
+2025-10-31,Medical Provider A,51.17,Medical,Necessary,Account_A
+2025-11-03,Online Retailer A,28.86,Shopping,Avoidable,Account_A
+2025-11-03,Online Retailer A,8.3,Shopping,Avoidable,Account_A
+2025-11-03,Online Retailer B,21.22,Shopping,Avoidable,Account_A
+2025-11-03,Online Retailer A,34.38,Shopping,Avoidable,Account_A
+2025-11-05,Supermarket,4.04,Groceries,Necessary,Account_B
+2025-11-05,Clothing/Department Store,45.2,Shopping,Avoidable,Account_B
+2025-11-05,Discount Grocery,13.24,Groceries,Necessary,Account_C
+2025-11-06,Supermarket,22.5,Groceries,Necessary,Account_B
+2025-11-06,Online Retailer B,29.5,Shopping,Avoidable,Account_A
+2025-11-06,Online Retailer A,5.61,Shopping,Avoidable,Account_A
+2025-11-07,Online Retailer D,104.85,Groceries,Necessary,Account_A
+2025-11-08,Supermarket,9.08,Groceries,Necessary,Account_B
+2025-11-08,Dollar Store,34.63,Shopping,Avoidable,Account_B
+2025-11-09,Other Purchase,20.66,Shopping,Avoidable,Account_B
+2025-11-09,Online Retailer A,76.78,Shopping,Avoidable,Account_A
+2025-11-10,Restaurant/Fast Food,4.52,Dining Out,Avoidable,Account_B
+2025-11-10,Dollar Store,29.68,Shopping,Avoidable,Account_B
+2025-11-10,Supermarket,12.75,Groceries,Necessary,Account_B
+2025-11-10,General Retailer,21.49,Groceries,Necessary,Account_B
+2025-11-10,Shipping Service,11.47,Shipping,Necessary,Account_B
+2025-11-11,Supermarket,8.1,Groceries,Necessary,Account_B
+2025-11-11,Warehouse Gas Station,31.12,Gas,Necessary,Account_B
+2025-11-11,Warehouse Store,83.43,Groceries,Necessary,Account_B
+2025-11-11,Dollar Store,2.79,Shopping,Avoidable,Account_B
+2025-11-11,Ethnic Grocery Store,56.07,Groceries,Necessary,Account_B
+2025-11-11,Ethnic Grocery Store,127.77,Groceries,Necessary,Account_B
+2025-11-11,Warehouse Gas Station,33.37,Gas,Necessary,Account_B
+2025-11-11,Warehouse Store,73.73,Groceries,Necessary,Account_B
+2025-11-11,Other Purchase,8.74,Shopping,Avoidable,Account_B
+2025-11-11,Other Purchase,9.73,Dining Out,Avoidable,Account_B
+2025-11-12,Loan Provider,774.58,Housing,Necessary,Account_C
+2025-11-12,Internet Provider,53.78,Utilities,Necessary,Account_A
+2025-11-12,Medical Provider B,49.02,Medical,Necessary,Account_A
+2025-11-12,ATM Withdrawal,992.79,Cash,Necessary,Account_C
+2025-11-13,Supermarket,35.53,Groceries,Necessary,Account_B
+2025-11-13,Online Retailer A,21.07,Shopping,Avoidable,Account_A
+2025-11-13,Online Retailer A,36.89,Shopping,Avoidable,Account_A
+2025-11-13,Ethnic Grocery Store,30.33,Groceries,Necessary,Account_B
+2025-11-13,Warehouse Store,116.96,Groceries,Necessary,Account_B
+2025-11-13,Online Retailer A,37.55,Shopping,Avoidable,Account_A
+2025-11-14,Discount Grocery,93.33,Groceries,Necessary,Account_C
+2025-11-14,Online Retailer A,10.43,Shopping,Avoidable,Account_A
+2025-11-14,HOA Payment,131.74,Housing,Necessary,Account_A
+2025-11-14,Supermarket,21.18,Groceries,Necessary,Account_B
+2025-11-14,Supermarket,3.89,Groceries,Necessary,Account_B
+2025-11-14,Online Retailer A,28.28,Shopping,Avoidable,Account_A
+2025-11-16,Streaming Service A,5.53,Subscriptions,Avoidable,Account_A
+2025-11-16,Online Retailer A,16.74,Shopping,Avoidable,Account_A
+2025-11-16,Online Retailer A,17.76,Shopping,Avoidable,Account_A
+2025-11-16,Supermarket,50.14,Groceries,Necessary,Account_B
+2025-11-16,Discount Grocery,32.83,Groceries,Necessary,Account_C
+2025-11-16,Dollar Store,35.68,Shopping,Avoidable,Account_B
+2025-11-16,Supermarket,5.99,Groceries,Necessary,Account_B
+2025-11-16,Ethnic Grocery Store,39.49,Groceries,Necessary,Account_B
+2025-11-16,Warehouse Store,172.91,Groceries,Necessary,Account_B
+2025-11-17,Supermarket,23.2,Groceries,Necessary,Account_A
+2025-11-17,Online Retailer A,24.11,Shopping,Avoidable,Account_A
+2025-11-19,Warehouse Store,5.64,Groceries,Necessary,Account_B
+2025-11-19,Restaurant/Fast Food,50.92,Medical,Necessary,Account_B
+2025-11-19,Warehouse Gas Station,27.14,Gas,Necessary,Account_B
+2025-11-20,Supermarket,13.19,Groceries,Necessary,Account_B
+2025-11-20,Grocery Store,25.24,Groceries,Necessary,Account_B
+2025-11-23,Supermarket,3.65,Groceries,Necessary,Account_B
+2025-11-24,Auto Service,108.05,Auto,Necessary,Account_A
+2025-11-24,Auto Insurance B,135.4,Insurance,Necessary,Account_A
+2025-11-24,Mobile/Internet Provider,45.45,Utilities,Necessary,Account_A
+2025-11-26,Supermarket,20.24,Groceries,Necessary,Account_B
+2025-11-27,Mobile/Internet Provider,77.95,Utilities,Necessary,Account_C
+2025-11-27,Electric Utility,203.03,Utilities,Necessary,Account_A
+2025-11-28,Online Retailer A,10.45,Shopping,Avoidable,Account_A
+2025-11-28,Online Retailer A,25.37,Shopping,Avoidable,Account_A
+2025-11-29,Warehouse Store,2.15,Groceries,Necessary,Account_A
+2025-11-29,Medical Provider A,129.62,Medical,Necessary,Account_A
+2025-11-29,Ethnic Grocery Store,20.24,Groceries,Necessary,Account_B
+2025-11-29,Mortgage Lender,3732.5,Housing,Necessary,Account_C
+2025-11-29,Warehouse Store,151.08,Groceries,Necessary,Account_B
+2025-11-29,Warehouse Gas Station,29.38,Gas,Necessary,Account_B
+2025-11-30,Discount Grocery,54.71,Groceries,Necessary,Account_C
+2025-11-30,Medical Provider A,49.36,Medical,Necessary,Account_A
+2025-12-03,Supermarket,61.98,Groceries,Necessary,Account_B
+2025-12-03,Supermarket,1.99,Groceries,Necessary,Account_B
+2025-12-05,Discount Grocery,54.42,Groceries,Necessary,Account_C
+2025-12-06,Loan Provider,793.14,Housing,Necessary,Account_C
+2025-12-08,Online Retailer A,62.75,Shopping,Avoidable,Account_A
+2025-12-08,Ethnic Grocery Store,78.19,Groceries,Necessary,Account_B
+2025-12-08,Ethnic Grocery Store,6.15,Groceries,Necessary,Account_B
+2025-12-10,Supermarket,38.59,Groceries,Necessary,Account_B
+2025-12-10,Restaurant/Fast Food,24.31,Dining Out,Avoidable,Account_B
+2025-12-11,Internet Provider,56.13,Utilities,Necessary,Account_A
+2025-12-11,Medical Provider B,49.44,Medical,Necessary,Account_A
+2025-12-12,Online Retailer A,20.84,Shopping,Avoidable,Account_A
+2025-12-13,General Retailer,61.82,Groceries,Necessary,Account_B
+2025-12-14,Water/Sewer Utility,271.71,Utilities,Necessary,Account_A
+2025-12-16,Online Retailer A,16.45,Shopping,Avoidable,Account_A
+2025-12-17,Discount Grocery,64.56,Groceries,Necessary,Account_C
+2025-12-17,Streaming Service A,5.31,Subscriptions,Avoidable,Account_A
+2025-12-19,Online Retailer B,83.15,Shopping,Avoidable,Account_A
+2025-12-19,Online Retailer B,55.28,Shopping,Avoidable,Account_A
+2025-12-19,Online Retailer A,160.58,Shopping,Avoidable,Account_A
+2025-12-21,Supermarket,78.94,Groceries,Necessary,Account_B
+2025-12-25,Ethnic Grocery Store,6.01,Groceries,Necessary,Account_B
+2025-12-25,Clothing/Department Store,26.51,Shopping,Avoidable,Account_B
+2025-12-25,Supermarket,21.53,Groceries,Necessary,Account_B
+2025-12-25,Supermarket,19.42,Groceries,Necessary,Account_B
+2025-12-25,Dollar Store,1.31,Shopping,Avoidable,Account_B
+2025-12-25,Auto Insurance B,134.32,Insurance,Necessary,Account_A
+2025-12-25,Mobile/Internet Provider,54.55,Utilities,Necessary,Account_A
+2025-12-25,Waste Disposal Service,74.61,Utilities,Necessary,Account_A
+2025-12-26,Parking,4.05,Entertainment,Avoidable,Account_A
+2025-12-26,Electric Utility,256.69,Utilities,Necessary,Account_A
+2025-12-26,Grocery Store,21.48,Groceries,Necessary,Account_B
+2025-12-26,Other Purchase,14.32,Personal Care,Avoidable,Account_B
+2025-12-26,Warehouse Gas Station,26.86,Gas,Necessary,Account_B
+2025-12-27,Restaurant/Fast Food,51.87,Dining Out,Avoidable,Account_B
+2025-12-27,Parking,7.39,Entertainment,Avoidable,Account_A
+2025-12-27,Parking,6.66,Entertainment,Avoidable,Account_A
+2025-12-27,Entertainment/Attraction,67.45,Entertainment,Avoidable,Account_B
+2025-12-28,Restaurant/Fast Food,26.58,Dining Out,Avoidable,Account_B
+2025-12-28,Warehouse Gas Station,27.18,Gas,Necessary,Account_B
+2025-12-28,Warehouse Store,259.94,Groceries,Necessary,Account_B
+2025-12-31,Medical Provider A,50.69,Medical,Necessary,Account_A
+2025-12-31,Mortgage Lender,3793.84,Housing,Necessary,Account_C
+2026-01-01,Dollar Store,1.39,Shopping,Avoidable,Account_B
+2026-01-01,Grocery Store,67.84,Groceries,Necessary,Account_B
+2026-01-02,Online Retailer A,71.17,Shopping,Avoidable,Account_A
+2026-01-03,HOA Payment,58.82,Housing,Necessary,Account_A
+2026-01-05,Online Retailer A,10.97,Shopping,Avoidable,Account_A
+2026-01-05,Warehouse Store,207.36,Groceries,Necessary,Account_B
+2026-01-05,Restaurant/Fast Food,28.2,Dining Out,Avoidable,Account_B
+2026-01-05,Ethnic Grocery Store,69.02,Groceries,Necessary,Account_B
+2026-01-06,Online Retailer A,56.21,Shopping,Avoidable,Account_A
+2026-01-07,Online Retailer A,62.1,Shopping,Avoidable,Account_A
+2026-01-10,Supermarket,67.22,Groceries,Necessary,Account_B
+2026-01-10,Discount Grocery,57.96,Groceries,Necessary,Account_C
+2026-01-10,Loan Provider,811.0,Housing,Necessary,Account_C
+2026-01-11,Online Retailer A,40.79,Shopping,Avoidable,Account_A
+2026-01-11,Internet Provider,54.12,Utilities,Necessary,Account_A
+2026-01-11,Auto Service,884.43,Auto,Necessary,Account_A
+2026-01-11,Medical Provider B,50.16,Medical,Necessary,Account_A
+2026-01-12,Warehouse Store,16.92,Groceries,Necessary,Account_B
+2026-01-12,Warehouse Gas Station,35.43,Gas,Necessary,Account_B
+2026-01-13,Ethnic Grocery Store,10.93,Groceries,Necessary,Account_B
+2026-01-13,Warehouse Store,91.69,Groceries,Necessary,Account_B
+2026-01-13,Ethnic Grocery Store,31.77,Groceries,Necessary,Account_B
+2026-01-13,Grocery Store,12.91,Groceries,Necessary,Account_B
+2026-01-13,General Retailer,24.31,Groceries,Necessary,Account_B
+2026-01-14,Supermarket,27.16,Groceries,Necessary,Account_B
+2026-01-14,Ethnic Grocery Store,13.1,Groceries,Necessary,Account_B
+2026-01-16,Online Retailer A,16.33,Shopping,Avoidable,Account_A
+2026-01-17,Streaming Service A,5.35,Subscriptions,Avoidable,Account_A
+2026-01-17,Mortgage Lender,201.97,Housing,Necessary,Account_C
+2026-01-21,Supermarket,113.5,Groceries,Necessary,Account_B
+2026-01-23,Auto Insurance B,128.07,Insurance,Necessary,Account_A
+2026-01-24,Electric Utility,241.42,Utilities,Necessary,Account_A
+2026-01-25,Mobile/Internet Provider,121.99,Utilities,Necessary,Account_A
+2026-01-25,Auto Service,704.2,Auto,Necessary,Account_B
+2026-01-25,Dollar Store,35.38,Shopping,Avoidable,Account_B
+2026-01-25,Ethnic Grocery Store,34.01,Groceries,Necessary,Account_B
+2026-01-27,Supermarket,52.97,Groceries,Necessary,Account_B
+2026-01-27,Restaurant/Fast Food,24.83,Dining Out,Avoidable,Account_B
+2026-01-27,Online Retailer B,92.93,Shopping,Avoidable,Account_A
+2026-01-28,Mortgage Lender,3723.62,Housing,Necessary,Account_C
+2026-01-28,Online Retailer A,10.02,Shopping,Avoidable,Account_A
+2026-01-28,Medical Provider A,23.95,Medical,Necessary,Account_A
+2026-01-29,Online Retailer A,4.62,Shopping,Avoidable,Account_A
+2026-01-29,Online Retailer A,6.71,Shopping,Avoidable,Account_A
+2026-01-29,Online Retailer A,10.87,Shopping,Avoidable,Account_A
+2026-01-31,Loan Provider,808.27,Housing,Necessary,Account_C
+2026-02-02,Warehouse Gas Station,50.84,Gas,Necessary,Account_B
+2026-02-02,Ethnic Grocery Store,29.85,Groceries,Necessary,Account_B
+2026-02-02,Warehouse Store,9.21,Groceries,Necessary,Account_A
+2026-02-02,Clothing/Department Store,32.3,Shopping,Avoidable,Account_B
+2026-02-02,Dollar Store,18.16,Shopping,Avoidable,Account_B
+2026-02-02,Warehouse Store,10.15,Groceries,Necessary,Account_B
+2026-02-02,Supermarket,5.04,Groceries,Necessary,Account_B
+2026-02-02,Warehouse Store,187.04,Groceries,Necessary,Account_B
+2026-02-02,Supermarket,9.46,Groceries,Necessary,Account_B
+2026-02-04,Discount Grocery,7.46,Groceries,Necessary,Account_C
+2026-02-05,HOA Payment,59.56,Housing,Necessary,Account_A
+2026-02-06,Discount Grocery,33.91,Groceries,Necessary,Account_C
+2026-02-06,Supermarket,96.6,Groceries,Necessary,Account_B
+2026-02-07,Online Retailer B,59.82,Shopping,Avoidable,Account_A
+2026-02-07,Medical Provider B,49.56,Medical,Necessary,Account_A
+2026-02-08,Online Retailer B,31.8,Shopping,Avoidable,Account_A
+2026-02-08,Internet Provider,52.72,Utilities,Necessary,Account_A
+2026-02-08,Online Retailer B,24.67,Shopping,Avoidable,Account_A
+2026-02-09,Clothing/Department Store,6.62,Shopping,Avoidable,Account_B
+2026-02-09,Clothing/Department Store,25.87,Shopping,Avoidable,Account_B
+2026-02-09,Restaurant/Fast Food,12.5,Dining Out,Avoidable,Account_B
+2026-02-09,Restaurant/Fast Food,18.38,Dining Out,Avoidable,Account_B
+2026-02-11,Discount Grocery,46.04,Groceries,Necessary,Account_C
+2026-02-12,Online Retailer B,52.62,Shopping,Avoidable,Account_A
+2026-02-13,Online Retailer A,15.77,Shopping,Avoidable,Account_A
+2026-02-13,Grocery Store,62.04,Groceries,Necessary,Account_B
+2026-02-14,Streaming Service A,5.58,Subscriptions,Avoidable,Account_A
+2026-02-17,Supermarket,29.52,Groceries,Necessary,Account_B
+2026-02-20,HOA Payment,137.67,Housing,Necessary,Account_A
+2026-02-21,Mobile/Internet Provider,123.26,Utilities,Necessary,Account_A
+2026-02-21,Waste Disposal Service,78.37,Utilities,Necessary,Account_A
+2026-02-21,Mortgage Lender,190.98,Housing,Necessary,Account_C
+2026-02-22,Auto Insurance B,105.71,Insurance,Necessary,Account_A
+2026-02-23,Online Retailer A,26.26,Shopping,Avoidable,Account_A
+2026-02-24,Grocery Store,7.76,Groceries,Necessary,Account_B
+2026-02-24,Supermarket,23.83,Groceries,Necessary,Account_B
+2026-02-24,Supermarket,95.28,Groceries,Necessary,Account_B
+2026-02-25,Electric Utility,287.52,Utilities,Necessary,Account_A
+2026-02-25,Other Purchase,130.58,Utilities,Necessary,Account_C
+2026-02-26,Clothing/Department Store,46.27,Shopping,Avoidable,Account_B
+2026-02-27,Loan Provider,835.81,Housing,Necessary,Account_C
+2026-02-27,Mortgage Lender,3703.12,Housing,Necessary,Account_C
+2026-02-27,Discount Grocery,48.49,Groceries,Necessary,Account_C
+2026-02-28,Online Retailer A,32.62,Shopping,Avoidable,Account_A
+2026-02-28,Restaurant/Fast Food,11.92,Dining Out,Avoidable,Account_B
+2026-03-02,Grocery Gas Station,41.1,Gas,Necessary,Account_B
+2026-03-02,Dollar Store,4.32,Shopping,Avoidable,Account_B
+2026-03-02,Warehouse Store,268.89,Groceries,Necessary,Account_B
+2026-03-02,Ethnic Grocery Store,83.4,Groceries,Necessary,Account_B
+2026-03-02,Grocery Store,27.25,Groceries,Necessary,Account_B
+2026-03-02,Ethnic Grocery Store,24.92,Groceries,Necessary,Account_B
+2026-03-02,Restaurant/Fast Food,19.1,Dining Out,Avoidable,Account_A
+2026-03-05,Supermarket,41.69,Groceries,Necessary,Account_B
+2026-03-06,Online Retailer A,6.24,Shopping,Avoidable,Account_A
+2026-03-10,Restaurant/Fast Food,13.03,Dining Out,Avoidable,Account_B
+2026-03-10,Restaurant/Fast Food,64.82,Dining Out,Avoidable,Account_B
+2026-03-10,Warehouse Store,215.59,Groceries,Necessary,Account_B
+2026-03-10,Ethnic Grocery Store,10.28,Groceries,Necessary,Account_B
+2026-03-10,Ethnic Grocery Store,69.48,Groceries,Necessary,Account_B
+2026-03-11,Online Retailer B,55.75,Shopping,Avoidable,Account_A
+2026-03-11,Medical Provider B,50.37,Medical,Necessary,Account_A
+2026-03-11,AI Subscription,22.99,Subscriptions,Avoidable,Account_A
+2026-03-11,Internet Provider,56.1,Utilities,Necessary,Account_A
+2026-03-11,Digital Entertainment,17.66,Shopping,Avoidable,Account_A
+2026-03-14,Online Retailer A,7.57,Shopping,Avoidable,Account_A
+2026-03-16,Online Retailer A,17.09,Shopping,Avoidable,Account_A
+2026-03-17,Streaming Service A,5.46,Subscriptions,Avoidable,Account_A
+2026-03-18,Supermarket,20.15,Groceries,Necessary,Account_B
+2026-03-23,Clothing/Department Store,10.85,Shopping,Avoidable,Account_B
+2026-03-24,Warehouse Store,71.64,Groceries,Necessary,Account_B
+2026-03-24,Warehouse Gas Station,43.57,Gas,Necessary,Account_B
+2026-03-24,Ethnic Grocery Store,3.98,Groceries,Necessary,Account_B
+2026-03-24,Mobile/Internet Provider,119.68,Utilities,Necessary,Account_A
+2026-03-26,Auto Insurance B,110.06,Insurance,Necessary,Account_A
+2026-03-26,Electric Utility,166.83,Utilities,Necessary,Account_A
+2026-03-28,Supermarket,40.06,Groceries,Necessary,Account_B
+2026-03-28,Gas Station,31.38,Cash,Necessary,Account_C
+2026-03-28,Discount Grocery,11.91,Groceries,Necessary,Account_C
+2026-03-29,Mortgage Lender,3749.09,Housing,Necessary,Account_C
+2026-04-01,Gas Station,2935.36,Cash,Necessary,Account_C
+2026-04-01,Gas Station,5198.5,Cash,Necessary,Account_C
+2026-04-03,Loan Provider,782.7,Housing,Necessary,Account_C
+2026-04-04,Mortgage Lender,196.51,Housing,Necessary,Account_C
+2026-04-05,Warehouse Store,104.16,Groceries,Necessary,Account_B
+2026-04-05,Warehouse Gas Station,17.26,Gas,Necessary,Account_B
+2026-04-05,Ethnic Grocery Store,73.08,Groceries,Necessary,Account_C
+2026-04-07,Entertainment/Attraction,30.27,Entertainment,Avoidable,Account_B
+2026-04-08,Discount Grocery,55.59,Groceries,Necessary,Account_C
+2026-04-09,Medical Provider B,49.0,Medical,Necessary,Account_A
+2026-04-10,AI Subscription,21.33,Subscriptions,Avoidable,Account_A
+2026-04-10,Internet Provider,54.02,Utilities,Necessary,Account_A
+2026-04-15,Online Retailer A,15.84,Shopping,Avoidable,Account_A
+2026-04-16,Streaming Service A,5.66,Subscriptions,Avoidable,Account_A
+2026-04-16,Water/Sewer Utility,137.48,Utilities,Necessary,Account_A
+2026-04-17,HOA Payment,56.56,Housing,Necessary,Account_A
+2026-04-22,Discount Grocery,30.38,Groceries,Necessary,Account_C
+2026-04-23,Mobile/Internet Provider,82.52,Utilities,Necessary,Account_A
+2026-04-23,Waste Disposal Service,74.85,Utilities,Necessary,Account_A
+2026-04-24,Auto Insurance B,108.34,Insurance,Necessary,Account_A
+2026-04-25,Electric Utility,132.72,Utilities,Necessary,Account_A
+2026-04-29,Loan Provider,771.73,Loan,Necessary,Account_C
+2026-04-30,Mortgage Lender,3762.23,Housing,Necessary,Account_C

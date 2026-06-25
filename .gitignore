@@ -1,0 +1,52 @@
+# ── Secrets & credentials ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Real financial data (NEVER commit) ───────────────────────────────────────
+transactions.csv
+salary_expenses.csv
+bofa_cc_expenses.csv
+citi_cc_expenses.csv
+cc_expenses_categorized.csv
+stmt.csv
+Statement_*.txt
+Statement_*.csv
+Citi_Bank_Statement_*.txt
+SalaryAccountTransactions.pdf
+
+# ── Trained model (large binary, regenerated via --retrain) ──────────────────
+models/*.joblib
+finance_model.joblib
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/*.log
+*.log
+
+# ── Python bytecode ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+finance_env/
+venv/
+env/
+.venv/
+
+# ── IDE and OS files ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# ── Build / distribution ──────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+
+# ── pytest cache ──────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
